@@ -65,6 +65,7 @@ export default function AdminFinancePage() {
   ];
 
   return <AdminShell active="finanzas" title="Finanzas" description="Consulta cada pedido, quién lo solicitó, cómo se distribuye el dinero y qué valores siguen pendientes de pago o liquidación.">
+    <a href="/admin/finanzas/vega-express" className="mb-4 flex min-h-12 items-center gap-3 rounded-lg border border-slate-200 bg-white p-4 font-black text-[#D82016]"><Bike size={20}/>Liquidador Vega Express</a>
     <form onSubmit={load} className="flex flex-col gap-3 rounded-lg border border-slate-200 bg-white p-4 sm:flex-row">
       <input type="password" value={password} onChange={e => setPassword(e.target.value)} placeholder="Clave administrativa" className="min-h-11 flex-1 rounded-lg border px-4" />
       <button className="min-h-11 rounded-lg bg-[#D82016] px-6 font-black text-white">Cargar información</button>
